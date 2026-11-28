@@ -1,0 +1,20 @@
+{
+  "name": "lens-ui",
+  "version": "1.0.0",
+  "description": "Lens UI — Liquid Glass light-only design system, 6 WCAG-verified color themes, mandatory React primitives, and 5-gate anti-regression guard.",
+  "license": "MIT",
+  "author": {
+    "name": "Xensail",
+    "url": "https://github.com/Xensail"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Xensail/lens-ui"
+  },
+  "skills": [
+    "skills/lens-ui"
+  ],
+  "rules": [
+    "rules/AGENTS.md"
+  ]
+}

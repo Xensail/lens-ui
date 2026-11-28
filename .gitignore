@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+.AppleDouble
+.LSOverride
+*.log
+.env
+.env.*
+coverage/
+test-results/
+playwright-report/

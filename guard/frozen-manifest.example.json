@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "description": "Module-level UI freeze lockfile. Switch status to 'frozen' after visual acceptance; add a module id or file path to 'unfreeze' only when explicitly authorized to modify.",
+  "unfreeze": [],
+  "css_guards": {
+    "files": [
+      "dist/lens-ui.css"
+    ],
+    "important_ceiling": 0
+  },
+  "modules": {
+    "shell_primitives": {
+      "label": "Viewport-Split Shell & 6 Mandatory Primitives",
+      "status": "draft",
+      "files": [
+        "packages/react/primitives/ViewportSplitShell.tsx",
+        "packages/react/primitives/DataTable.tsx",
+        "packages/react/primitives/PopoverSelect.tsx",
+        "packages/react/primitives/CreatableSelect.tsx",
+        "packages/react/primitives/DatePickerPopover.tsx",
+        "packages/react/primitives/ModalShell.tsx",
+        "packages/react/primitives/MetricCard.tsx",
+        "packages/react/primitives/FilterPills.tsx",
+        "packages/react/primitives/CleanList.tsx"
+      ]
+    },
+    "executive_overview": {
+      "label": "Executive Overview & Gallery",
+      "status": "draft",
+      "files": [
+        "src/pages/overview.tsx"
+      ]
+    }
+  }
+}

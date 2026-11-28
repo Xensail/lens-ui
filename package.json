@@ -1,0 +1,44 @@
+{
+  "name": "lens-ui",
+  "version": "1.0.0",
+  "description": "Lens UI — Liquid Glass light-only executive design system, 6 WCAG-verified color themes, mandatory React primitives, cross-agent SKILL.md, and 5-gate anti-regression UI guard.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Xensail/lens-ui.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "lens-ui",
+    "design-system",
+    "liquid-glass",
+    "executive-dashboard",
+    "agent-skill",
+    "coding-agent",
+    "react-primitives",
+    "css-tokens",
+    "ui-guard",
+    "wcag",
+    "vibe-coding"
+  ],
+  "exports": {
+    "./css": "./dist/lens-ui.css",
+    "./tokens.css": "./dist/lens-ui.tokens.css",
+    "./tokens.json": "./tokens/tokens.json"
+  },
+  "bin": {
+    "ui-guard": "./guard/ui-guard.mjs"
+  },
+  "scripts": {
+    "tokens:build": "node scripts/build-tokens.mjs",
+    "tokens:check": "node scripts/build-tokens.mjs --check",
+    "guard": "node guard/ui-guard.mjs --root . --css dist/lens-ui.css --tokens tokens/tokens.json --src packages/react",
+    "audit:clean-room": "node scripts/clean-room-audit.mjs",
+    "showcase": "node scripts/serve-showcase.mjs",
+    "test": "node scripts/test-all.mjs",
+    "check": "npm run tokens:check && npm run guard && npm run audit:clean-room && npm test"
+  }
+}

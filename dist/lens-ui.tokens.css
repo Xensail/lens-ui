@@ -1,0 +1,219 @@
+/* GENERATED from tokens/tokens.json — DO NOT EDIT BY HAND. Run `npm run tokens:build`. */
+:root {
+  color-scheme: light;
+  --lg-surface-canvas: #f4f7fb;
+  --lg-surface-canvas-top: #e9f4ee;
+  --lg-surface-canvas-bottom: #f8fafd;
+  --lg-surface-panel: #ffffff;
+  --lg-surface-panel-glass: rgba(255, 255, 255, 0.84);
+  --lg-surface-panel-elevated: rgba(255, 255, 255, 0.94);
+  --lg-surface-tray-start: #e7eff5;
+  --lg-surface-tray-end: #dce6ef;
+  --lg-surface-subtle: #f1f5f9;
+  --lg-surface-header: #f8fafc;
+  --lg-surface-popover: rgba(255, 255, 255, 0.97);
+  --lg-surface-nav-pill: rgba(255, 255, 255, 0.62);
+  --lg-surface-nav-lens: #ffffff;
+  --lg-overlay-backdrop: rgba(15, 23, 42, 0.28);
+  --lg-text-primary: #0f172a;
+  --lg-text-secondary: #475569;
+  --lg-text-muted: #556478;
+  --lg-cta-bg: #181c22;
+  --lg-cta-bg-hover: #272d36;
+  --lg-cta-fg: #ffffff;
+  --lg-border-hairline: rgba(15, 23, 42, 0.065);
+  --lg-border-default: #e2e8f0;
+  --lg-border-control: #8795a7;
+  --lg-border-glass-highlight: rgba(255, 255, 255, 0.96);
+  --lg-status-success: #047857;
+  --lg-status-success-bg: #ecfdf5;
+  --lg-status-warning: #9a5400;
+  --lg-status-warning-bg: #fff7e0;
+  --lg-status-danger: #be123c;
+  --lg-status-danger-bg: #fff1f2;
+  --lg-status-info: #1d4ed8;
+  --lg-status-info-bg: #eff6ff;
+  --lg-chart-data: #24324d;
+  --lg-chart-secondary: #64748b;
+  --lg-chart-grid: #e2e8f0;
+  --lg-ramp-1: #cbd5e1;
+  --lg-ramp-2: #94a3b8;
+  --lg-ramp-3: #64748b;
+  --lg-ramp-4: #334155;
+  --lg-ramp-5: #0f172a;
+  --lg-cat-people: #2563eb;
+  --lg-cat-system: #7c3aed;
+  --lg-cat-data: #059669;
+  --lg-cat-rule: #d97706;
+  --lg-cat-domain: #0284c7;
+  --lg-font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Avenir Next", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", sans-serif;
+  --lg-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --lg-font-hero: 32px;
+  --lg-font-metric: 28px;
+  --lg-font-title: 22px;
+  --lg-font-section: 16px;
+  --lg-font-body: 14px;
+  --lg-font-compact: 13px;
+  --lg-font-caption: 12px;
+  --lg-font-micro: 11px;
+  --lg-line-height-body: 1.55;
+  --lg-lens-x: 0px;
+  --lg-lens-w: 0px;
+  --lg-pop-x: 0px;
+  --lg-pop-y: 0px;
+  --lg-pop-w: 180px;
+  --lg-space-1: 4px;
+  --lg-space-2: 8px;
+  --lg-space-3: 12px;
+  --lg-space-4: 16px;
+  --lg-space-5: 20px;
+  --lg-space-6: 24px;
+  --lg-space-8: 32px;
+  --lg-radius-control: 10px;
+  --lg-radius-popover: 14px;
+  --lg-radius-card: 20px;
+  --lg-radius-modal: 22px;
+  --lg-radius-pill: 999px;
+  --lg-size-topbar: 68px;
+  --lg-size-topbar-pill: 40px;
+  --lg-size-control: 34px;
+  --lg-size-control-compact: 30px;
+  --lg-size-capacity-strip: 58px;
+  --lg-size-content-max: 1400px;
+  --lg-blur-nav: blur(28px) saturate(190%);
+  --lg-blur-popover: blur(24px) saturate(180%);
+  --lg-blur-backdrop: blur(8px);
+  --lg-shadow-glass-nav: inset 0 1px 0.5px rgba(255, 255, 255, 0.96), 0 4px 18px rgba(15, 23, 42, 0.055);
+  --lg-shadow-glass-lens: 0 2px 8px rgba(15, 23, 42, 0.085), 0 0.5px 1px rgba(15, 23, 42, 0.05);
+  --lg-shadow-card: inset 0 1px 0 rgba(255, 255, 255, 0.92), 0 6px 20px rgba(15, 23, 42, 0.045);
+  --lg-shadow-card-hover: inset 0 1px 0 rgba(255, 255, 255, 0.96), 0 14px 32px rgba(15, 23, 42, 0.085);
+  --lg-shadow-popover: 0 14px 34px rgba(15, 23, 42, 0.13), 0 2px 6px rgba(15, 23, 42, 0.04);
+  --lg-shadow-modal: 0 28px 80px rgba(15, 23, 42, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --lg-motion-fast: 150ms;
+  --lg-motion-panel: 220ms;
+  --lg-motion-spring: 360ms;
+  --lg-ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --lg-ease-lens: cubic-bezier(0.34, 1.42, 0.64, 1);
+  --lg-accent: #84cc16;
+  --lg-accent-strong: #46730c;
+  --lg-accent-hover: #385d09;
+  --lg-accent-on-fill: #1a2e05;
+  --lg-accent-soft: #f1fae3;
+  --lg-accent-soft-strong: #e3f5c4;
+  --lg-accent-soft-border: rgba(70, 115, 12, 0.26);
+  --lg-accent-glow: rgba(132, 204, 22, 0.26);
+  --lg-focus-ring: #46730c;
+  --lg-chart-accent: #558b12;
+  --lg-notch-plate-start: #f1fae3;
+  --lg-notch-plate-end: #dff3bf;
+}
+
+/* Theme: Citrus Lime (柠檬绿) */
+:root[data-accent="citrus-lime"], [data-accent="citrus-lime"] {
+  --lg-accent: #84cc16;
+  --lg-accent-strong: #46730c;
+  --lg-accent-hover: #385d09;
+  --lg-accent-on-fill: #1a2e05;
+  --lg-accent-soft: #f1fae3;
+  --lg-accent-soft-strong: #e3f5c4;
+  --lg-accent-soft-border: rgba(70, 115, 12, 0.26);
+  --lg-accent-glow: rgba(132, 204, 22, 0.26);
+  --lg-focus-ring: #46730c;
+  --lg-chart-accent: #558b12;
+  --lg-surface-canvas-top: #e9f4ee;
+  --lg-notch-plate-start: #f1fae3;
+  --lg-notch-plate-end: #dff3bf;
+}
+
+/* Theme: Solar Orange (暖阳橙) */
+:root[data-accent="solar-orange"], [data-accent="solar-orange"] {
+  --lg-accent: #ff5a1f;
+  --lg-accent-strong: #c2410c;
+  --lg-accent-hover: #9a3412;
+  --lg-accent-on-fill: #1f1108;
+  --lg-accent-soft: #fff3ec;
+  --lg-accent-soft-strong: #ffe2d1;
+  --lg-accent-soft-border: rgba(194, 65, 12, 0.26);
+  --lg-accent-glow: rgba(255, 90, 31, 0.22);
+  --lg-focus-ring: #c2410c;
+  --lg-chart-accent: #d9480f;
+  --lg-surface-canvas-top: #e8f0fa;
+  --lg-notch-plate-start: #fff2e7;
+  --lg-notch-plate-end: #ffe2cb;
+}
+
+/* Theme: Glacier Blue (冰川蓝) */
+:root[data-accent="glacier-blue"], [data-accent="glacier-blue"] {
+  --lg-accent: #2563eb;
+  --lg-accent-strong: #1d4ed8;
+  --lg-accent-hover: #1e40af;
+  --lg-accent-on-fill: #ffffff;
+  --lg-accent-soft: #eff6ff;
+  --lg-accent-soft-strong: #dbeafe;
+  --lg-accent-soft-border: rgba(29, 78, 216, 0.24);
+  --lg-accent-glow: rgba(37, 99, 235, 0.20);
+  --lg-focus-ring: #1d4ed8;
+  --lg-chart-accent: #2563eb;
+  --lg-surface-canvas-top: #e3effd;
+  --lg-notch-plate-start: #edf5ff;
+  --lg-notch-plate-end: #d7e8ff;
+}
+
+/* Theme: Emerald Mint (翡翠青) */
+:root[data-accent="emerald-mint"], [data-accent="emerald-mint"] {
+  --lg-accent: #10b981;
+  --lg-accent-strong: #047857;
+  --lg-accent-hover: #065f46;
+  --lg-accent-on-fill: #052e16;
+  --lg-accent-soft: #ecfdf5;
+  --lg-accent-soft-strong: #d1fae5;
+  --lg-accent-soft-border: rgba(4, 120, 87, 0.25);
+  --lg-accent-glow: rgba(16, 185, 129, 0.22);
+  --lg-focus-ring: #047857;
+  --lg-chart-accent: #059669;
+  --lg-surface-canvas-top: #e5f4f1;
+  --lg-notch-plate-start: #ebfbf4;
+  --lg-notch-plate-end: #d0f5e5;
+}
+
+/* Theme: Royal Indigo (星云靛) */
+:root[data-accent="royal-indigo"], [data-accent="royal-indigo"] {
+  --lg-accent: #4f46e5;
+  --lg-accent-strong: #4338ca;
+  --lg-accent-hover: #3730a3;
+  --lg-accent-on-fill: #ffffff;
+  --lg-accent-soft: #eef2ff;
+  --lg-accent-soft-strong: #e0e7ff;
+  --lg-accent-soft-border: rgba(67, 56, 202, 0.24);
+  --lg-accent-glow: rgba(79, 70, 229, 0.20);
+  --lg-focus-ring: #4338ca;
+  --lg-chart-accent: #4f46e5;
+  --lg-surface-canvas-top: #eaeefe;
+  --lg-notch-plate-start: #eff2ff;
+  --lg-notch-plate-end: #dde4ff;
+}
+
+/* Theme: Graphite Mono (石墨极简) */
+:root[data-accent="graphite-mono"], [data-accent="graphite-mono"] {
+  --lg-accent: #181c22;
+  --lg-accent-strong: #181c22;
+  --lg-accent-hover: #334155;
+  --lg-accent-on-fill: #ffffff;
+  --lg-accent-soft: #f1f5f9;
+  --lg-accent-soft-strong: #e2e8f0;
+  --lg-accent-soft-border: rgba(15, 23, 42, 0.18);
+  --lg-accent-glow: rgba(15, 23, 42, 0.14);
+  --lg-focus-ring: #181c22;
+  --lg-chart-accent: #334155;
+  --lg-surface-canvas-top: #edf0f5;
+  --lg-notch-plate-start: #f1f5f9;
+  --lg-notch-plate-end: #e2e8f0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --lg-motion-fast: 0ms;
+    --lg-motion-panel: 0ms;
+    --lg-motion-spring: 0ms;
+  }
+}
